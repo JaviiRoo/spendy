@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Añade estilos propios si quieres */
+:root{
+  --card-bg: theme('colors.white');
+}
+
+/* ejemplo de un util custom: */
+.btn-shadow {
+  box-shadow: 0 6px 18px rgba(15,23,42,0.06);
+}
